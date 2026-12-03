@@ -95,7 +95,7 @@ Fix $`q=q_j`$ and take $`\delta=\pi/(16q)`$. For $`q`$ sufficiently large, the r
 ```math
 \sum_{n\ne\pm1,\,d(n\beta)\le2\delta}|\widehat f(n)|
 \le Cq^{-2},\qquad
-d(s)=\operatorname{dist}_{\mathbb R/(2\pi\mathbb Z)}(s,\{\beta,-\beta\}).
+d(s)=\mathrm{dist}_{\mathbb R/(2\pi\mathbb Z)}(s,\{\beta,-\beta\}).
 ```
 
 To recover the remaining frequencies from uniformly bounded data, choose a smooth periodic cutoff $`0\le\chi\le1`$ equal to one for $`d\le\delta`$ and zero for $`d\ge2\delta`$, with $`|\chi'|\le C/\delta`$. Set $`g=(1-\chi)/m`$ and extend it by zero at the roots. Simplicity of the two zeros gives $`|m(s)|\ge c_Td(s)`$. Off the inner arcs, $`|g(s)|\le C_T/d(s)`$ and $`|g'(s)|\le C_T/d(s)^2`$. Integrating yields $`\|g\|_2\le C_T\delta^{-1/2}`$ and $`\|g'\|_2\le C_T\delta^{-3/2}`$. Split the Fourier series at $`N=\lceil1/\delta\rceil`$. Cauchy–Schwarz and Parseval give
