@@ -88,9 +88,9 @@ d_{\mathrm{tr}}(K,L)\le\lVert f\rVert_\infty,\qquad
 **小乘子的频率间距。** 记 $`\lVert x\rVert_{\mathbb Z}`$ 为到最近整数的距离。设 $`p_k/q_k`$ 为 $`\alpha`$ 的第 $`k`$ 个收敛分数。连分数的估计及第二类最佳逼近性质给出
 
 ```math
-\frac1{q_{k+1}+q_k}<\lVert q_k\alpha\rVert_{\mathbb Z}<\frac1{q_{k+1}},\qquad
+\frac1{q_{k+1}+q_k}\lt \lVert q_k\alpha\rVert_{\mathbb Z}\lt \frac1{q_{k+1}},\qquad
 \lVert r\alpha\rVert_{\mathbb Z}\ge\lVert q_{k-1}\alpha\rVert_{\mathbb Z}
-\quad(0<|r|<q_k).
+\quad(0\lt |r|\lt q_k).
 ```
 
 第一式来自将下一项完整商代入连分数公式。第二式也可由相邻收敛分数的行列式为 $`\pm1`$ 看出。取 $`0<r<q_k`$，把 $`(r,p)`$ 写成 $`(q_{k-1},p_{k-1})`$ 与 $`(q_k,p_k)`$ 的整数线性组合。第一个系数非零，两个系数若均非零则异号。由于相邻收敛分数的误差异号，两项对 $`r\alpha-p`$ 的贡献同号，绝对值至少为 $`|q_{k-1}\alpha-p_{k-1}|`$。对整数 $`p`$ 取最小值即得结论。这里只需充分大的 $`k`$。

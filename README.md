@@ -83,9 +83,9 @@ with an absolute $`C`$, including for segments and points.
 Write $`\|y\|_{\mathbb Z}`$ for distance to the nearest integer. Two elementary convergent estimates, for all sufficiently large $`j`$, are
 
 ```math
-\|q_j\alpha\|_{\mathbb Z}<q_{j+1}^{-1},\qquad
-\|k\alpha\|_{\mathbb Z}\ge\|q_{j-1}\alpha\|_{\mathbb Z}>
-\frac{1}{q_j+q_{j-1}}\quad(0<|k|<q_j).
+\|q_j\alpha\|_{\mathbb Z}\lt q_{j+1}^{-1},\qquad
+\|k\alpha\|_{\mathbb Z}\ge\|q_{j-1}\alpha\|_{\mathbb Z}\gt
+\frac{1}{q_j+q_{j-1}}\quad(0\lt |k|\lt q_j).
 ```
 
 For clarity, put $`e_i=q_i\alpha-p_i`$. The consecutive errors alternate in sign and decrease in absolute value. The determinant identity gives $`1=q_j|e_{j-1}|+q_{j-1}|e_j|`$, yielding the displayed bounds on $`|e_i|`$. For the best-approximation inequality, express $`(k,p)`$, with $`0<k<q_j`$ and $`p`$ a nearest integer to $`k\alpha`$, in the integer basis $`(q_{j-1},p_{j-1}),(q_j,p_j)`$. The first coefficient is nonzero. If the second is nonzero, the coefficients have opposite signs, so their errors add in absolute value. In either case $`|k\alpha-p|\ge |e_{j-1}|`$.
@@ -93,7 +93,7 @@ For clarity, put $`e_i=q_i\alpha-p_i`$. The consecutive errors alternate in sign
 Fix $`q=q_j`$ and take $`\delta=\pi/(16q)`$. For $`q`$ sufficiently large, the radius-$`2\delta`$ arcs about the two zeros of $`m`$ are disjoint. If $`n\beta`$ lies in the arc about $`\sigma\beta`$, with $`\sigma\in\{-1,1\}`$ and $`n\ne\sigma`$, then $`\|(n-\sigma)\alpha\|_{\mathbb Z}\le\delta/\pi`$. Thus $`|n-\sigma|\ge q`$. Two distinct indices in the same arc are separated by at least $`q`$, by applying the same argument to their difference. Within each arc, order the positive and negative indices separately by absolute value. After omission of $`\pm1`$, the $`k`$-th absolute value in each list is at least $`kq-1`$. The coefficient estimate now gives
 
 ```math
-\sum_{\substack{n\ne\pm1\\d(n\beta)\le2\delta}}|\widehat f(n)|
+\sum_{n\ne\pm1,\,d(n\beta)\le2\delta}|\widehat f(n)|
 \le Cq^{-2},\qquad
 d(s)=\operatorname{dist}_{\mathbb R/(2\pi\mathbb Z)}(s,\{\beta,-\beta\}).
 ```
